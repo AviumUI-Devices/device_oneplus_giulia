@@ -7,5 +7,7 @@
         android:isStatic="true"
         android:priority="700"
         android:targetPackage="com.android.wifi.resources"
-        android:targetName="WifiCustomization" />
+        android:targetName="WifiCustomization"
+        android:requiredSystemPropertyName="ro.boot.prjname"
+        android:requiredSystemPropertyValue="23867" />
 </manifest>
