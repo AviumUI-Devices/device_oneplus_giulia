@@ -16,6 +16,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Avium Flags
 AVIUM_BUILDTYPE := Official
+AVIUM_MAINTAINER := binbin323
 TARGET_INCLUDE_GOOGLEIME := true
 TARGET_GOOGLEIME_OVERRIDE_IME := false
 
