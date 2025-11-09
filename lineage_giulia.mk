@@ -17,8 +17,15 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 # Avium Flags
 AVIUM_BUILDTYPE := Official
 AVIUM_MAINTAINER := binbin323
-TARGET_INCLUDE_GOOGLEIME := true
-TARGET_GOOGLEIME_OVERRIDE_IME := false
+
+ifeq ($(GMS_STATUS),true)
+    WITH_GMS := true
+    TARGET_GMS_TYPE := FULL
+else
+    WITH_GMS := false
+    TARGET_INCLUDE_GOOGLEIME := true
+    TARGET_GOOGLEIME_OVERRIDE_IME := true
+endif
 
 PRODUCT_NAME := lineage_giulia
 PRODUCT_DEVICE := giulia
