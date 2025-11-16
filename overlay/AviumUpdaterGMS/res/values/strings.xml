@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="updater_server_url" translatable="false">https://blog.wzwzx.cn/ota/ota_gms.json</string>
+    <string name="menu_changelog_url" translatable="false">https://blog.wzwzx.cn/ota/changelog.html</string>
+
+</resources>

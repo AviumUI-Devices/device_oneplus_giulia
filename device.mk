@@ -40,6 +40,14 @@ PRODUCT_PACKAGES += \
     OPlusWifiResTarget \
     OPlusWifiResTargetCN
 
+ifeq ($(GMS_STATUS),true)
+PRODUCT_PACKAGES += \
+    AviumUpdaterGMS
+else
+PRODUCT_PACKAGES += \
+    AviumUpdater
+endif
+
 # Regional properties
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/root/vendor/odm/etc/23851/build.default.prop:$(TARGET_COPY_OUT_ODM)/etc/23851/build.default.prop \
