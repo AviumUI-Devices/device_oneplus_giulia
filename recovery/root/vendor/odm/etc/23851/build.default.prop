@@ -1,6 +1,9 @@
+# Device info
 ro.product.odm.device=OP5D2BL1
 ro.product.odm.model=PKG110
 ro.product.odm.name=PKG110
 ro.vendor.oplus.regionmark=CN
 vendor.usb.product_string=OnePlus Ace5
 bluetooth.device.default_name=OnePlus Ace5
+
+persist.vendor.nfc.config_file_name=libnfc-mtp-SN220.conf_23851
