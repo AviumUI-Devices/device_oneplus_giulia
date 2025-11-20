@@ -15,7 +15,8 @@ $(call inherit-product, device/oneplus/giulia/device.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Avium Flags
-AVIUM_BUILDTYPE := Official
+AVIUM_IS_OFFICIAL := true
+AVIUM_BUILDTYPE := Beta
 AVIUM_MAINTAINER := binbin323
 
 ifeq ($(GMS_STATUS),true)
